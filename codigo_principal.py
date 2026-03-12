@@ -1,0 +1,7 @@
+idUsuario=None
+nombreUsuario=None
+documentoUsuario=None
+epsUsuario=None
+telefonoUsuario=None
+correoUsuario=None
+contraseñaUsuario=None
